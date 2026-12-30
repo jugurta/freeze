@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Freeze</string>
+    <string name="device_admin_label">Freeze Kiosk DPC</string>
+    <string name="device_admin_description">Manages Single-App Kiosk Lock Task mode, allowlist policies, and device recovery.</string>
+    <string name="kiosk_notification_channel_name">Kiosk Watchdog</string>
+    <string name="kiosk_notification_channel_desc">Keeps the floating exit button overlay and crash recovery watchdog active.</string>
+    <string name="kiosk_notification_title">Kiosk Mode Active</string>
+    <string name="kiosk_notification_text">Floating exit button and watchdog service are running.</string>
+    <string name="fab_exit_content_desc">Exit Kiosk Mode</string>
+    <string name="accessibility_service_label">Freeze Kiosk Lock</string>
+    <string name="accessibility_service_description">Keeps the selected app locked in the foreground until unlocked with the Freeze unlock button.</string>
+</resources>
